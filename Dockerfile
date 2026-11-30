@@ -26,4 +26,4 @@ USER appuser
 EXPOSE 8000
 
 # Migrate, then serve. See scripts/start.sh.
-CMD ["./scripts/start.sh"]
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
